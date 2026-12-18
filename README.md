@@ -67,7 +67,15 @@ Add support:
 
 ### Firmware 1.2.2
 Add support:
-- XPR cartridge support up to 1.5Mo with NBBK of value 32 only  
+- XPR cartridge support up to 1.5Mb with NBBK of value 32 only  
+
+### Firmware 1.2.3
+Add support:
+- XPR full support including NBBK folding less than 512kb blocks  
+- CRO full support up to 1.5Mb and folding less than 512kb blocks  
+
+Changes:
+- Moved the arrow one char right, so less in the border of the screen  
 
 ## Updating the firmware
 
